@@ -1,5 +1,20 @@
 # NyayaSetu — bridge to justice
 
+**Human-reviewed legal-aid decision support | FastAPI · Next.js · PostgreSQL · OCR**
+
+[Architecture](#architecture) · [Run locally](#run-it) · [Demo walkthrough](docs/DEMO.md) · [Test report](docs/TEST_REPORT.md) · [Evaluation](docs/EVALUATION.md) · [Limitations](#known-limitations)
+
+**Technical differentiator:** rules, evidence provenance and role-based access govern eligibility workflows; AI assists extraction and drafting rather than deciding eligibility.
+
+| Reviewable output | Engineering mechanism |
+|---|---|
+| Case facts | OCR, structured extraction and source-span evidence |
+| Eligibility | Deterministic rule engine and auditable calculation trace |
+| Drafts | Grounded source checks and human review |
+| Verification | Synthetic scenario tests and access-control checks |
+
+> Research/demo prototype. Legal data is unverified, all prisoner records are synthetic, and this is not legal advice. Do not use it to make real legal decisions without qualified review.
+
 About three in four people in Indian prisons are undertrials. Section 479 BNSS (earlier s.436A CrPC) says an undertrial
 who has served half the maximum sentence — one-third for a first-time offender — must be released on bail, and no
 undertrial may be held beyond the maximum. Very few eligible people are identified, because records are scattered and
