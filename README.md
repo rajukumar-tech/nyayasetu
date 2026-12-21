@@ -1,5 +1,7 @@
 # NyayaSetu — bridge to justice
 
+[Fresh verification results](TEST_RESULTS.md)
+
 **Human-reviewed legal-aid decision support | FastAPI · Next.js · PostgreSQL · OCR**
 
 [Architecture](#architecture) · [Run locally](#run-it) · [Demo walkthrough](docs/DEMO.md) · [Test report](docs/TEST_REPORT.md) · [Evaluation](docs/EVALUATION.md) · [Limitations](#known-limitations)
